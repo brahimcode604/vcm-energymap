@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+vcmrs-venv/
+*.egg-info/
+
+# Build outputs
+build/
+dist/
+CMakeFiles/
+*.o
+*.a
+*.bin
+
+# Model weights and archives
+*.pth
+*.pt
+*.pkl
+*.tar
+*.tar.gz
+*.zip
+weights/
+models/*/weights/
+
+# Data and generated media
+/data/
+/datasets/
+/data_small/
+*.yuv
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Logs and runtime outputs
+*.log
+logs/
+outputs/
+results_remote/
+/results_exp/
+/test_vcmrs/
+__pycache__/
+
+# Environment and secrets
+.env
+*.env
+secrets/
+credentials/
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+
+# External third-party source roots
+/VCM-RS-v1.0/
+/VCM-RS-v0.12/
+/CompressAI-Vision/
+/HM/

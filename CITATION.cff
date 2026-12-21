@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: vcm-energymap
+message: If you use this research repository, please cite it.
+type: software
+authors:
+  - family-names: El Bahloul
+    given-names: Brahim
+repository-code: https://github.com/brahimcode604/vcm-energymap
+license: MIT
+keywords:
+  - video coding for machines
+  - VCM-RS
+  - VTM
+  - Faster R-CNN
+  - energy
+  - RAPL
