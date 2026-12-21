@@ -35,6 +35,10 @@ models/*/weights/
 *.jpeg
 *.bmp
 
+# Keep repository figures while ignoring generated PNG media
+!results/
+!results/**/*.png
+
 # Logs and runtime outputs
 *.log
 logs/
