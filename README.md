@@ -1,10 +1,18 @@
-# vcm-energymap
+# VCM EnergyMap: Energy-Efficient Video Coding for Machines
 
 ![Python 3.8](https://img.shields.io/badge/python-3.8-blue)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-Ce dépôt caractérise la précision, le débit, le temps et l’énergie d’une chaîne VCM combinant VCM-RS v1.0, VTM et Faster R-CNN via CompressAI-Vision. Il ajoute une mesure par étape du paquet CPU et de ses différentes phases.
+**Reproducible energy and rate–accuracy analysis for Video Coding for Machines (VCM).** This research repository evaluates how video-compression settings affect detection accuracy, bitrate, runtime, and CPU energy in a VCM-RS v1.0 / VTM / Faster R-CNN pipeline using CompressAI-Vision.
+
+Ce projet étudie le compromis entre précision, débit, temps d’exécution et énergie dans une chaîne de **Video Coding for Machines (VCM)**. Il mesure les différentes étapes du pipeline avec les compteurs Intel RAPL et documente les scripts, données et limites nécessaires à la reproductibilité.
+
+**Collaboration / Contact:** [Brahim EL BAHLOUL](mailto:b.elbahloul6370@uca.ac.ma) — questions, research collaboration, dataset access, and reproducibility feedback are welcome. For contributions, see [CONTRIBUTING.md](CONTRIBUTING.md); for technical questions, [open a GitHub issue](https://github.com/brahimcode604/vcm-energymap/issues).
+
+**Topics:** video coding for machines, video compression, energy efficiency, computer vision, object detection, reproducible research, Intel RAPL.
+
+See [the discoverability and research-visibility checklist](docs/DISCOVERABILITY.md) for GitHub topics, release/DOI guidance, and search-engine indexing steps.
 
 ## Question de recherche et hypothèse
 
